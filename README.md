@@ -39,7 +39,7 @@ Built with **AWS CDK v2** and **Kiro AI**.
 - AWS CLI configured: `aws configure`
 - AWS account bootstrapped: `cdk bootstrap`
 
----
+---our
 
 ## Quick Start
 
@@ -90,7 +90,7 @@ CloudFormation console:
 | `KiroNatEip` | Elastic IP for NAT Gateway |
 | `KiroPublicRtId` | Public Route Table ID |
 | `KiroPrivateRtId` | Private Route Table ID |
-| `KiroFlowLogGroup` | CloudWatch Log Group name |
+| `KiroFlowLogGroup` | CloudWatch Log Group name | new branch setup
 
 ---
 
